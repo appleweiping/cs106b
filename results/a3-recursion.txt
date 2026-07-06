@@ -1,0 +1,32 @@
+========================================================
+ SimpleTest: Assignment 3: Recursion!
+========================================================
+[PROVIDED] A single word has two emphases ... PASS
+[PROVIDED] Punctuation and spacing are preserved, not multiplied ... PASS
+[PROVIDED] Four-word sentence yields sixteen emphases ... PASS
+[PROVIDED] A sentence with no words has one (unchanged) emphasis ... PASS
+[PROVIDED] Empty string yields one empty emphasis ... PASS
+[STUDENT]  Repeated word collapses via the Set (case makes them distinct) ... PASS
+[PROVIDED] Order 0 draws exactly one triangle, unchanged ... PASS
+[PROVIDED] Triangle count is 3^order ... PASS
+[PROVIDED] Order 1 places three half-size triangles at the corners ... PASS
+[PROVIDED] Negative order reports an error ... PASS
+[STUDENT]  All recorded triangles lie within the outer triangle's bbox ... PASS
+[PROVIDED] Empty input yields an empty schedule ... PASS
+[PROVIDED] Zero hours means no shifts can be taken ... PASS
+[PROVIDED] Picks the single most valuable shift when only one fits ... PASS
+[PROVIDED] Combines non-overlapping shifts within the hour budget ... PASS
+[PROVIDED] Respects the hour budget over raw value ... PASS
+[PROVIDED] Negative hours reports an error ... PASS
+[STUDENT]  Chooses a fewer-but-more-valuable non-overlapping set ... PASS
+[PROVIDED] Apex carries nothing on their back ... PASS
+[PROVIDED] Second row each carry half of one body weight ... PASS
+[PROVIDED] Middle of the third row ... PASS
+[PROVIDED] Pyramid is left-right symmetric ... PASS
+[PROVIDED] Invalid positions report an error ... PASS
+[PROVIDED] Memoization makes a deep query instant ... PASS
+[STUDENT]  Row total equals the total weight carried below ... PASS
+--------------------------------------------------------
+Summary: 25 passed, 0 failed, 25 total.
+ALL TESTS PASSED.
+========================================================
