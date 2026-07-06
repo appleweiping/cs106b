@@ -8,6 +8,7 @@
 #ifndef _stanford_grid_h
 #define _stanford_grid_h
 
+#include <initializer_list>
 #include <ostream>
 #include <vector>
 #include "error.h"
@@ -20,6 +21,18 @@ public:
 
     Grid(int numRows, int numCols, ValueType value = ValueType()) {
         resize(numRows, numCols, value);
+    }
+
+    /* Enables Grid<int> g = {{1, 2}, {3, 4}}; every row must be equal length. */
+    Grid(std::initializer_list<std::initializer_list<ValueType>> rows) {
+        _rows = static_cast<int>(rows.size());
+        _cols = (_rows == 0) ? 0 : static_cast<int>(rows.begin()->size());
+        for (const auto& row : rows) {
+            if (static_cast<int>(row.size()) != _cols) {
+                error("Grid: initializer rows must all have the same length");
+            }
+            for (const auto& v : row) _elements.push_back(v);
+        }
     }
 
     void resize(int numRows, int numCols, ValueType value = ValueType()) {

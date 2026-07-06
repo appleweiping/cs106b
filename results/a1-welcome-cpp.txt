@@ -1,0 +1,27 @@
+========================================================
+ SimpleTest: Assignment 1: Welcome to C++!
+========================================================
+[PROVIDED] Dropping onto a low cell just increments it ... PASS
+[PROVIDED] A single topple spreads to four neighbours ... PASS
+[PROVIDED] Out-of-bounds drop is a no-op ... PASS
+[PROVIDED] Chained topples conserve/lose grains at the edges only ... PASS
+[STUDENT]  Sandpile addition is Abelian: order of drops doesn't matter ... PASS
+[PROVIDED] Pen-up movement draws nothing ... PASS
+[PROVIDED] Pen-down absolute move draws one segment from origin ... PASS
+[PROVIDED] Color and width apply to subsequent segments ... PASS
+[STUDENT]  Pen can be raised and lowered mid-script ... PASS
+[STUDENT]  Commands are case-insensitive and whitespace-tolerant ... PASS
+[PROVIDED] Order 0 base cases ... PASS
+[PROVIDED] Small orders match the handout ... PASS
+[PROVIDED] A and B are always the same length and mirror images ... PASS
+[PROVIDED] Negative order reports an error ... PASS
+[STUDENT]  Swapping A<->B in the A-sequence yields the B-sequence ... PASS
+[PROVIDED] Only removes vowels/spaces, keeps consonants incl. Y ... PASS
+[PROVIDED] Handles empty and all-vowel strings ... PASS
+[PROVIDED] Strips digits and punctuation ... PASS
+[STUDENT]  Y is a consonant in every position ... PASS
+[STUDENT]  Whitespace-only input yields empty string ... PASS
+--------------------------------------------------------
+Summary: 20 passed, 0 failed, 20 total.
+ALL TESTS PASSED.
+========================================================
