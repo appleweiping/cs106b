@@ -1,0 +1,24 @@
+========================================================
+ SimpleTest: Assignment 4: Recursion to the Rescue!
+========================================================
+[PROVIDED] Empty graph has a (trivial) perfect matching ... PASS
+[PROVIDED] Odd number of people cannot be perfectly matched ... PASS
+[PROVIDED] Simple two-person mutual pairing matches ... PASS
+[PROVIDED] A path of four can be perfectly matched ... PASS
+[PROVIDED] A star graph of four cannot be perfectly matched ... PASS
+[PROVIDED] Max-weight matching of an empty graph is empty ... PASS
+[PROVIDED] Max-weight picks the heavier of two competing edges ... PASS
+[PROVIDED] Max-weight may leave someone unmatched to gain total weight ... PASS
+[PROVIDED] Max-weight combines disjoint heavy edges ... PASS
+[STUDENT]  A five-cycle has no perfect matching but a four-cycle does ... PASS
+[PROVIDED] Empty country is trivially ready with zero stockpiles ... PASS
+[PROVIDED] A single isolated city needs its own stockpile ... PASS
+[PROVIDED] A star can be covered by stockpiling the center only ... PASS
+[PROVIDED] A path of five needs two stockpiles, not one ... PASS
+[PROVIDED] Two disconnected components each need coverage ... PASS
+[PROVIDED] Negative budget reports an error ... PASS
+[STUDENT]  A ring of six can be covered with two well-placed stockpiles ... PASS
+--------------------------------------------------------
+Summary: 17 passed, 0 failed, 17 total.
+ALL TESTS PASSED.
+========================================================
