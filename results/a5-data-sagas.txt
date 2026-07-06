@@ -1,0 +1,42 @@
+========================================================
+ SimpleTest: Assignment 5: Data Sagas
+========================================================
+[PROVIDED] Top-0 of any stream is empty ... PASS
+[PROVIDED] Empty stream yields nothing ... PASS
+[PROVIDED] Fewer than k elements returns them all, in descending order ... PASS
+[PROVIDED] Returns the k heaviest, in descending order ... PASS
+[PROVIDED] Order of arrival does not matter ... PASS
+[STUDENT]  Ties at the cutoff keep exactly k elements ... PASS
+[STUDENT]  topK matches a brute-force sort on a large pseudo-random stream ... PASS
+[STUDENT]  topK runs in O(n log k): near-flat as n grows with fixed k ...     TIME_OPERATION out = topK(in, 100) (size 50000) completed in 5.3653 ms
+    TIME_OPERATION out = topK(in, 100) (size 100000) completed in 9.7799 ms
+    TIME_OPERATION out = topK(in, 100) (size 200000) completed in 19.5748 ms
+    TIME_OPERATION out = topK(in, 100) (size 400000) completed in 38.206 ms
+PASS
+[PROVIDED] A fresh HeapPQueue is empty ... PASS
+[PROVIDED] peek/dequeue on an empty queue reports an error ... PASS
+[PROVIDED] Elements come out in ascending weight order (handout example) ... PASS
+[PROVIDED] A newly-added lowest element jumps to the front ... PASS
+[PROVIDED] enqueue then dequeue sorts a shuffled batch (heapsort) ... PASS
+[STUDENT]  Growing past the initial capacity preserves heap order ... PASS
+[STUDENT]  Interleaved enqueue/dequeue keeps the minimum correct ... PASS
+[STUDENT]  n enqueues then n dequeues runs in O(n log n) ...     TIME_OPERATION { for (int i = 0; i < n; i++) pq.enqueue({ "x", (int)((i * 2654435761u) % 1000003) }); while (!pq.isEmpty()) pq.dequeue(); } (size 50000) completed in 12.3141 ms
+    TIME_OPERATION { for (int i = 0; i < n; i++) pq.enqueue({ "x", (int)((i * 2654435761u) % 1000003) }); while (!pq.isEmpty()) pq.dequeue(); } (size 100000) completed in 27.8538 ms
+    TIME_OPERATION { for (int i = 0; i < n; i++) pq.enqueue({ "x", (int)((i * 2654435761u) % 1000003) }); while (!pq.isEmpty()) pq.dequeue(); } (size 200000) completed in 67.6763 ms
+    TIME_OPERATION { for (int i = 0; i < n; i++) pq.enqueue({ "x", (int)((i * 2654435761u) % 1000003) }); while (!pq.isEmpty()) pq.dequeue(); } (size 400000) completed in 165.434 ms
+PASS
+[PROVIDED] Combining zero sequences yields an empty sequence ... PASS
+[PROVIDED] Combining a single sequence returns it unchanged ... PASS
+[PROVIDED] Combining empty sequences yields empty ... PASS
+[PROVIDED] Six sorted sequences merge into one sorted run (handout example) ... PASS
+[PROVIDED] Duplicate weights across lists are all kept ... PASS
+[STUDENT]  Uneven list sizes (one giant, several tiny) still merge correctly ... PASS
+[STUDENT]  combine runs in O(n log k): doubling k roughly adds a constant slope ...     TIME_OPERATION out = combine(lists) (size 4) completed in 23.0117 ms
+    TIME_OPERATION out = combine(lists) (size 16) completed in 32.5697 ms
+    TIME_OPERATION out = combine(lists) (size 64) completed in 42.8696 ms
+    TIME_OPERATION out = combine(lists) (size 256) completed in 53.8024 ms
+PASS
+--------------------------------------------------------
+Summary: 23 passed, 0 failed, 23 total.
+ALL TESTS PASSED.
+========================================================

@@ -1,0 +1,17 @@
+========================================================
+ SimpleTest: Assignment 6: Huffman Coding
+========================================================
+[PROVIDED] encodeText follows the tree paths ... PASS
+[PROVIDED] decodeText inverts encodeText ... PASS
+[PROVIDED] flattenTree then unflattenTree reproduces the tree ... PASS
+[PROVIDED] buildHuffmanTree needs at least two distinct characters ... PASS
+[PROVIDED] buildHuffmanTree gives shorter codes to more frequent chars ... PASS
+[PROVIDED] compress then decompress is the identity on real text ... PASS
+[STUDENT]  Round-trips a variety of messages ... PASS
+[STUDENT]  Huffman actually compresses repetitive English text ...     [compression] 1800 chars: 14400 bits -> 6560 bits (45% of original)
+PASS
+[STUDENT]  Every distinct byte value round-trips through the tree logic ... PASS
+--------------------------------------------------------
+Summary: 9 passed, 0 failed, 9 total.
+ALL TESTS PASSED.
+========================================================

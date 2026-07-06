@@ -1,0 +1,16 @@
+========================================================
+ SimpleTest: Assignment 7: Trailblazer
+========================================================
+[PROVIDED] BFS finds a fewest-edges path ... PASS
+[PROVIDED] BFS returns empty when no path exists ... PASS
+[PROVIDED] Dijkstra finds the lowest-cost path, not the fewest-edges one ... PASS
+[PROVIDED] Trivial start==end path is a single node at zero cost ... PASS
+[PROVIDED] A* matches Dijkstra's optimal cost with coordinates ... PASS
+[PROVIDED] Kruskal builds a minimum spanning tree of the right total cost ... PASS
+[STUDENT]  A* expands no more cheaply than the optimal cost on a grid ... PASS
+[STUDENT]  Dijkstra and BFS agree when all edge weights are equal ... PASS
+[STUDENT]  Kruskal on a disconnected graph yields a spanning forest ... PASS
+--------------------------------------------------------
+Summary: 9 passed, 0 failed, 9 total.
+ALL TESTS PASSED.
+========================================================
