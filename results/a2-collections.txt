@@ -1,0 +1,22 @@
+========================================================
+ SimpleTest: Assignment 2: Fun with Collections
+========================================================
+[PROVIDED] kGramsIn counts substrings correctly ... PASS
+[PROVIDED] kGramsIn edge cases ... PASS
+[PROVIDED] normalize produces a unit vector ... PASS
+[PROVIDED] topKGramsIn keeps only the most frequent entries ... PASS
+[PROVIDED] cosineSimilarity of identical profiles is 1 ... PASS
+[PROVIDED] guessLanguageOf picks the closest corpus ... PASS
+[STUDENT]  topKGramsIn asking for more than exists returns everything ... PASS
+[STUDENT]  cosine similarity of disjoint profiles is 0 ... PASS
+[PROVIDED] No sources means nothing floods ... PASS
+[PROVIDED] Water spreads through connected low ground ... PASS
+[PROVIDED] A wall of high terrain blocks the water ... PASS
+[PROVIDED] Water does not move diagonally ... PASS
+[PROVIDED] Height threshold is inclusive ... PASS
+[STUDENT]  Multiple sources flood their own basins ... PASS
+[STUDENT]  A source above the water line stays dry ... PASS
+--------------------------------------------------------
+Summary: 15 passed, 0 failed, 15 total.
+ALL TESTS PASSED.
+========================================================
