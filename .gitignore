@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+build/
+bin/
+
+# Editor / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Large / downloaded data (fetched at runtime, never committed)
+data/
+*.zip
