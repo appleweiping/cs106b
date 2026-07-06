@@ -20,6 +20,7 @@ non-graphical re-implementation** of exactly the public surface the CS106B
 | `hashmap.h`, `hashset.h` | `HashMap<K,V>`, `HashSet<T>` |
 | `stack.h`, `queue.h` | `Stack<T>`, `Queue<T>` |
 | `priorityqueue.h` | `PriorityQueue<T>` (min-PQ, FIFO tie-break) |
+| `bits.h` | `Bit` (the 0/1 type used by Huffman coding) |
 | `strlib.h` | `toUpperCase`, `stringSplit`, `stringToInteger`, ... |
 | `lexicon.h` | `Lexicon` (word + prefix lookup) |
 | `simpio.h` | console input helpers |
